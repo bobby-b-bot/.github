@@ -1,0 +1,26 @@
+name: Privacy / data request
+description: See or delete what the bot stores about you, or stop it from replying to you.
+title: "Privacy request"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** Give only the ID or username asked for below, and nothing else about yourself.
+        What the bot stores is explained in the repo's README (and, for Discord, its Privacy Policy).
+  - type: dropdown
+    id: request
+    attributes:
+      label: What would you like?
+      options:
+        - Delete my data
+        - Tell me what is stored about me
+        - Stop the bot from replying to me
+    validations:
+      required: true
+  - type: input
+    id: account
+    attributes:
+      label: Your account
+      description: "Discord or Telegram: your numeric user ID. Reddit: your username."
+    validations:
+      required: true

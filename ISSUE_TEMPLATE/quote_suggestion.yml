@@ -1,0 +1,21 @@
+name: Suggest a quote
+description: A King Robert line the bot should know.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: quote
+    attributes:
+      label: The quote
+      description: As close to the show as possible. One quote per line if you have several.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where it's from
+      description: Season and episode, if you know them.
+  - type: input
+    id: gif
+    attributes:
+      label: Link to a GIF or clip (optional)
+      description: Some quotes link to a GIF of the scene.
